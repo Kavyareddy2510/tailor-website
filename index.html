@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TailorPro — Boutique Tailoring</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-row">
+      <a class="brand" href="#top" aria-label="TailorPro home">
+        <span class="brand-mark" aria-hidden="true">TP</span>
+        <span class="brand-text">
+          <span class="brand-name">TailorPro</span>
+          <span class="brand-tag">Boutique Tailoring</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Reviews</a>
+        <a class="nav-cta" href="#contact">Book</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Perfect fit. Premium finish.</p>
+          <h1>Tailoring that makes you look sharp—every time.</h1>
+          <p class="lead">
+            From daily wear alterations to wedding outfits, TailorPro delivers precise measurements, clean stitching,
+            and on-time delivery.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Request Appointment</a>
+            <a class="btn btn-ghost" href="#pricing">View Price List</a>
+          </div>
+
+          <div class="hero-metrics" role="list" aria-label="Highlights">
+            <div class="metric" role="listitem">
+              <span class="metric-value">24–72h</span>
+              <span class="metric-label">Typical turnaround</span>
+            </div>
+            <div class="metric" role="listitem">
+              <span class="metric-value">1 free</span>
+              <span class="metric-label">Re-fit adjustment</span>
+            </div>
+            <div class="metric" role="listitem">
+              <span class="metric-value">5★</span>
+              <span class="metric-label">Customer satisfaction</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Quick booking">
+          <div class="hero-card-top">
+            <h2>Quick Booking</h2>
+            <p class="muted">Tell us what you need. We’ll call you back.</p>
+          </div>
+
+          <form class="mini-form" id="miniForm" novalidate>
+            <label>
+              <span>Name</span>
+              <input name="name" autocomplete="name" required placeholder="Your name" />
+            </label>
+            <label>
+              <span>Phone</span>
+              <input name="phone" autocomplete="tel" inputmode="tel" required placeholder="e.g. 9876543210" />
+            </label>
+            <label>
+              <span>Service</span>
+              <select name="service" required>
+                <option value="">Select</option>
+                <option>Alterations</option>
+                <option>Custom Stitching</option>
+                <option>Bridal / Wedding</option>
+                <option>Uniforms</option>
+              </select>
+            </label>
+            <button class="btn btn-primary" type="submit">Send Request</button>
+            <p class="form-hint muted">We never share your number.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Services</h2>
+          <p class="muted">Everything you need for a confident fit.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Alterations</h3>
+            <p class="muted">Hemming, waist adjustment, sleeve shortening, resizing, zipper replacement, and more.</p>
+            <ul class="checklist">
+              <li>Same-day options</li>
+              <li>Clean finishing</li>
+              <li>One free re-fit</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Custom Stitching</h3>
+            <p class="muted">Shirts, blouses, suits, kurtas, pants—crafted from your fabric and preferences.</p>
+            <ul class="checklist">
+              <li>Precision measurements</li>
+              <li>Style guidance</li>
+              <li>Premium stitching</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Bridal / Wedding</h3>
+            <p class="muted">Fit-focused tailoring for special occasions with attention to comfort and detail.</p>
+            <ul class="checklist">
+              <li>Multiple trials</li>
+              <li>Urgent delivery</li>
+              <li>Finishing touches</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <h2>Pricing</h2>
+          <p class="muted">Simple, transparent rates. Final price depends on fabric and complexity.</p>
+        </div>
+
+        <div class="pricing-grid" role="list">
+          <div class="price-card" role="listitem">
+            <h3>Alterations</h3>
+            <p class="price">From ₹199</p>
+            <ul class="muted">
+              <li>Hemming / length</li>
+              <li>Waist / side adjustment</li>
+              <li>Zip / hook fixes</li>
+            </ul>
+            <a class="btn btn-ghost" href="#contact">Get exact quote</a>
+          </div>
+
+          <div class="price-card featured" role="listitem" aria-label="Most popular">
+            <div class="badge">Most popular</div>
+            <h3>Custom Shirt / Kurta</h3>
+            <p class="price">From ₹899</p>
+            <ul class="muted">
+              <li>Modern / classic fit</li>
+              <li>Collar & cuff options</li>
+              <li>Trial available</li>
+            </ul>
+            <a class="btn btn-primary" href="#contact">Book measurement</a>
+          </div>
+
+          <div class="price-card" role="listitem">
+            <h3>Suit / Blazer</h3>
+            <p class="price">From ₹3499</p>
+            <ul class="muted">
+              <li>Structured tailoring</li>
+              <li>Premium finishing</li>
+              <li>Multiple fittings</li>
+            </ul>
+            <a class="btn btn-ghost" href="#contact">Talk to tailor</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <h2>Gallery</h2>
+          <p class="muted">A few examples of fit, finish, and craftsmanship.</p>
+        </div>
+
+        <div class="gallery" aria-label="Work samples">
+          <button class="gallery-item" type="button" data-title="Formal Suit" data-subtitle="Sharp lapel, clean shoulders">
+            <span class="g-label">Formal Suit</span>
+          </button>
+          <button class="gallery-item" type="button" data-title="Wedding Outfit" data-subtitle="Comfort-fit, premium finish">
+            <span class="g-label">Wedding Outfit</span>
+          </button>
+          <button class="gallery-item" type="button" data-title="Classic Shirt" data-subtitle="Modern fit, crisp collar">
+            <span class="g-label">Classic Shirt</span>
+          </button>
+          <button class="gallery-item" type="button" data-title="Ethnic Wear" data-subtitle="Precision stitching">
+            <span class="g-label">Ethnic Wear</span>
+          </button>
+          <button class="gallery-item" type="button" data-title="Alterations" data-subtitle="Hemming and tapering">
+            <span class="g-label">Alterations</span>
+          </button>
+          <button class="gallery-item" type="button" data-title="Uniforms" data-subtitle="Batch orders on time">
+            <span class="g-label">Uniforms</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="testimonials">
+      <div class="container">
+        <div class="section-head">
+          <h2>Customer Reviews</h2>
+          <p class="muted">Real feedback from our regulars.</p>
+        </div>
+
+        <div class="quotes">
+          <figure class="quote">
+            <blockquote>“Perfect fitting and fast delivery. My blazer looks brand new after alterations.”</blockquote>
+            <figcaption>— Arjun S.</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>“Great suggestions on style and cut. Shirt stitching is super clean.”</blockquote>
+            <figcaption>— Nisha K.</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>“Wedding outfit fitting was on point. Very professional experience.”</blockquote>
+            <figcaption>— Sameer R.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <h2>Book an Appointment</h2>
+          <p class="muted">Share your details and we’ll confirm your slot.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Store Details</h3>
+            <dl class="contact-dl">
+              <div>
+                <dt>Address</dt>
+                <dd>12, Main Market Road, Your City</dd>
+              </div>
+              <div>
+                <dt>Hours</dt>
+                <dd>Mon–Sat: 10:00 AM – 8:00 PM</dd>
+              </div>
+              <div>
+                <dt>Phone</dt>
+                <dd><a href="tel:+919876543210">+91 98765 43210</a></dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:hello@tailorpro.example">hello@tailorpro.example</a></dd>
+              </div>
+            </dl>
+            <div class="note">
+              <strong>Tip:</strong> Bring the shoes you’ll wear most often for accurate pant length.
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="field-grid">
+              <label>
+                <span>Full name *</span>
+                <input name="name" autocomplete="name" required placeholder="Your full name" />
+              </label>
+              <label>
+                <span>Phone *</span>
+                <input name="phone" autocomplete="tel" inputmode="tel" required placeholder="10-digit number" />
+              </label>
+              <label>
+                <span>Email</span>
+                <input name="email" autocomplete="email" type="email" placeholder="you@example.com" />
+              </label>
+              <label>
+                <span>Service *</span>
+                <select name="service" required>
+                  <option value="">Select a service</option>
+                  <option>Alterations</option>
+                  <option>Custom Stitching</option>
+                  <option>Bridal / Wedding</option>
+                  <option>Uniforms</option>
+                </select>
+              </label>
+              <label>
+                <span>Preferred date *</span>
+                <input name="date" type="date" required />
+              </label>
+              <label>
+                <span>Preferred time</span>
+                <select name="time">
+                  <option value="">Anytime</option>
+                  <option>10:00 AM</option>
+                  <option>12:00 PM</option>
+                  <option>3:00 PM</option>
+                  <option>6:00 PM</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              <span>Notes</span>
+              <textarea name="notes" rows="4" placeholder="Tell us what you need (e.g., sleeve shorten by 1 inch)"></textarea>
+            </label>
+
+            <button class="btn btn-primary" type="submit">Submit Request</button>
+            <p class="muted small">Fields marked * are required.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Gallery preview">
+      <div class="modal-backdrop" data-close="true"></div>
+      <div class="modal-card" role="document">
+        <button class="modal-close" type="button" aria-label="Close" data-close="true">×</button>
+        <div class="modal-media" aria-hidden="true"></div>
+        <div class="modal-body">
+          <h3 id="modalTitle">Title</h3>
+          <p class="muted" id="modalSubtitle">Subtitle</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p class="muted">© <span id="year"></span> TailorPro. All rights reserved.</p>
+      <a class="muted" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
